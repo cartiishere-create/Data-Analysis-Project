@@ -1,1 +1,1 @@
-Member 1: Upload src/data_management.py to the shared repository. Do not overwrite other members files.
+Member 2: Upload src/analysis_visualization.py to the shared repository. Do not overwrite other members files.
