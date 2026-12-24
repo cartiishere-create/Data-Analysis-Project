@@ -1,1 +1,1 @@
-Member 3: Upload app.py, src/helpers.py, src/preprocessing_export.py, docs, project README, requirements, .gitignore, and the dataset. Coordinate with Members 1 and 2 so their source files are present under src/.
+Member 1: Upload src/data_management.py to the shared repository. Do not overwrite other members files.
